@@ -1,4 +1,5 @@
-![](http://www.noelshack.com/2016-41-1476447819-c-tech.png)
+![C Tech](http://image.noelshack.com/fichiers/2016/41/1476447819-c-tech.png)
+
 Page officielle de l'équipe C Tech pour le projet Darties dans le cadre de la Licence Pro S2IMa.
 
 # Contexte
@@ -9,9 +10,9 @@ Ce groupe possède une solution de reporting permettant de piloter son activité
 
 # Objectifs
 
-*Mettre à jour les technologies de cette solution pour la rendre plus pérennes et plus souple aux évolutions
-*Créer une application mobile Android pour permettre un accès aux données par les directeurs de magasins (?)
-*Améliorer les fonctionnalités de reporting
+* Mettre à jour les technologies de cette solution pour la rendre plus pérennes et plus souple aux évolutions
+* Créer une application mobile Android pour permettre un accès aux données par les directeurs de magasins
+* Améliorer les fonctionnalités de reporting
 
 
 # Equipe
