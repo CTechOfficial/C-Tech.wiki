@@ -15,8 +15,8 @@ Ce groupe possède une solution de reporting permettant de piloter son activité
 
 # Equipe
 
-Product Owner                 Didier WALBRECQUE            walbrecque.e1301853@etud.univ-ubs.fr
-Product Owner testeur         Baptiste LIRET               liret.e1604766@etud.univ-ubs.fr
-Scrum Master                  Nicolas GLOANEC              gloanec.e1300647@etud.univ-ubs.f
-Tracker                       Thomas PERON                 peron.e1401989@etud.univ-ubs.fr
-Responsable qualité           Kylian BAINVEL               bainvel.e1604910@etud.univ-ubs.fr
+### Product Owner                 Didier WALBRECQUE            walbrecque.e1301853@etud.univ-ubs.fr
+### Product Owner testeur         Baptiste LIRET               liret.e1604766@etud.univ-ubs.fr
+### Scrum Master                  Nicolas GLOANEC              gloanec.e1300647@etud.univ-ubs.f
+### Tracker                       Thomas PERON                 peron.e1401989@etud.univ-ubs.fr
+### Responsable qualité           Kylian BAINVEL               bainvel.e1604910@etud.univ-ubs.fr
