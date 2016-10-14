@@ -1,3 +1,4 @@
+![](http://www.noelshack.com/2016-41-1476447819-c-tech.png)
 Page officielle de l'équipe C Tech pour le projet Darties dans le cadre de la Licence Pro S2IMa.
 
 # Contexte
